@@ -111,6 +111,8 @@ section .intro { color: var(--muted); margin: 0 0 28px; max-width: 64ch; }
 /* work */
 .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .w { padding: 22px; display: flex; flex-direction: column; }
+.w[id] { scroll-margin-top: 70px; }
+.w--wide { grid-column: 1 / -1; }
 .w .kind { font-size: 13px; color: var(--acc); font-weight: 500; margin: 0 0 6px; }
 .w h3 { font-size: 20px; line-height: 1.3; margin: 0 0 10px; }
 .w p { margin: 0 0 12px; font-size: 15px; }
@@ -229,8 +231,9 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
         <h3>Excelia Business School</h3>
         <p class="role">Master in Management (Programme Grande École), Master 1</p>
         <ul>
-          <li>Strategic Marketing: led a team of 4 on market research for an organic wine brand (Mazaé &amp; Kenan); wrote 8 research hypotheses and designed the questionnaire</li>
-          <li>Business Models and Strategy: led the team on whether Apple should acquire, partner or build to extend into AI; compared the options, proposed the recommendation and presented it</li>
+          <li>Consultancy Project: <a href="#michael-page">Responsible Sourcing for Michael Page France</a></li>
+          <li>Strategic Marketing: <a href="#mazae-kenan">led a team of 4 on market research for Mazaé &amp; Kenan</a>; wrote 8 research hypotheses and designed the questionnaire</li>
+          <li>Business Models and Strategy: <a href="#apple-strategy">led the Apple AI strategy case</a>; compared whether to acquire, partner or build, proposed the recommendation and presented it</li>
           <li>Supply Chain: individual ABC analysis of 385 products in Excel for Eurial (dairy)</li>
           <li>Supply Chain: organised the group’s tasks for a 12-month aggregate production plan (Skycell)</li>
         </ul>
@@ -271,7 +274,7 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
 
   <section id="work">
     <h2>Selected work</h2>
-    <p class="intro">Six projects, and the decisions they were meant to inform.</p>
+    <p class="intro">Projects in health economics, data analysis and business.</p>
     <div class="work">
       <article class="card w">
         <p class="kind">Budget impact</p>
@@ -281,9 +284,21 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
       </article>
       <article class="card w">
         <p class="kind">Real-world data</p>
-        <h3>Do patients who take their statins cost less?</h3>
-        <p>Using hospital records of 16,350 outpatients with dyslipidaemia, I found that about 30% were adherent and that better adherence went with lower total costs. I taught myself Python to build the data pipeline and an XGBoost model to forecast future costs.</p>
+        <h3><a href="projects/statin-adherence.html">Statin adherence and direct medical costs</a></h3>
+        <p>I studied statin adherence and direct medical costs in 16,350 outpatients with dyslipidaemia. About 30% met the study’s threshold for good adherence. I taught myself Python to build the data pipeline and an XGBoost model to forecast future costs.</p>
         <p class="meta">Undergraduate thesis, 2024</p>
+      </article>
+      <article class="card w" id="michael-page">
+        <p class="kind">Excelia Consultancy Project</p>
+        <h3><a href="projects/michael-page.html">Responsible Sourcing for Michael Page France</a></h3>
+        <p>My team received the <strong>Best In Class Grand Prix</strong> for this project.</p>
+        <p class="meta"><time datetime="2026-12-11">11 December 2026</time></p>
+      </article>
+      <article class="card w" id="mazae-kenan">
+        <p class="kind">Strategic marketing</p>
+        <h3><a href="projects/mazae-kenan.html">Market research for Mazaé &amp; Kenan</a></h3>
+        <p>I led a four-person team studying the French market for an organic wine brand. I developed eight research hypotheses and designed the questionnaire to test them.</p>
+        <p class="meta">Excelia course project, 2026</p>
       </article>
       <article class="card w">
         <p class="kind">Evidence synthesis</p>
@@ -292,21 +307,15 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
         <p class="meta">HTARI, 2024–2025</p>
       </article>
       <article class="card w">
-        <p class="kind">Market research</p>
-        <h3>What drives demand for an organic wine brand?</h3>
-        <p>I led a team of 4 on a market study for Mazaé &amp; Kenan, an organic wine brand in France. After a market review and 8 qualitative interviews, I wrote 8 research hypotheses, with price, packaging and segmentation as the priorities, and designed the questionnaire to test them.</p>
-        <p class="meta">Excelia course project, 2026</p>
-      </article>
-      <article class="card w">
-        <p class="kind">Strategy</p>
-        <h3>Should Apple acquire, partner or build its way into AI?</h3>
-        <p>As team lead I set the direction, split the work and planned the project. I compared the three options for extending Apple’s vertical integration into AI, proposed our recommendation and presented the deck.</p>
-        <p class="meta">Excelia course project, 2026</p>
-      </article>
-      <article class="card w">
         <p class="kind">Supply chain analysis</p>
         <h3>Which products earn their place in the range?</h3>
         <p>In an individual Excel ABC analysis for Eurial (dairy), I ranked 385 products by margin. The 193 class C products made up half of the range but only 4.4% of the margin, and I recommended actions for 3 of them.</p>
+        <p class="meta">Excelia course project, 2026</p>
+      </article>
+      <article class="card w w--wide" id="apple-strategy">
+        <p class="kind">Business strategy case</p>
+        <h3><a href="projects/apple-strategy.html">Apple’s AI integration strategy</a></h3>
+        <p>I led the team, compared acquisition, partnership and in-house development, and presented our recommendation.</p>
         <p class="meta">Excelia course project, 2026</p>
       </article>
     </div>
@@ -332,9 +341,9 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
   <section id="publications">
     <h2>Publications</h2>
     <ol class="pubs">
-      <li><strong>Nga NTT</strong>, Thanh LTN, Thang NH, Man TT, Son PL. Cost of stroke from patients’ perspective: a real-world evidence study in Vietnam. <span class="src">Hong Bang International University Journal of Science 7, 41–50 (2024). <a href="https://doi.org/10.59294/HIUJS.VOL.7.2024.684" rel="noopener">doi</a></span></li>
-      <li>Nhi VNY, Nhi TTY, Y NTN, <strong>Nga NTT</strong>, Thuy NTT. A comparison of Vietnamese, Malaysian, Thai and Indonesian EQ-5D-5L value sets using a Vietnamese sample of HER2-positive breast cancer patients. <span class="src">HIUJS 7, 81–88 (2024). <a href="https://doi.org/10.59294/HIUJS.VOL.7.2024.688" rel="noopener">doi</a></span></li>
-      <li>Poster: Direct medical costs and statin adherence in outpatients with dyslipidemia, Thu Duc District General Hospital, 2021–2023. <span class="src">41st Scientific and Technical Conference of Pharmacy (2024)</span></li>
+      <li><strong>Nga NTT</strong>, Thanh LTN, Thang NH, Man TT, Son PL. Cost of stroke from patients’ perspective: a real-world evidence study in Vietnam. <span class="src">Hong Bang International University Journal of Science 7, 41–50 (2024). <a href="https://hiujsapivjol.vjst.net/js/article/view/892" rel="noopener" aria-label="Read the cost of stroke article">Read article</a></span></li>
+      <li>Nhi VNY, Nhi TTY, Y NTN, <strong>Nga NTT</strong>, Thuy NTT. A comparison of Vietnamese, Malaysian, Thai and Indonesian EQ-5D-5L value sets using a Vietnamese sample of HER2-positive breast cancer patients. <span class="src">HIUJS 7, 81–88 (2024). <a href="https://hiujsapivjol.vjst.net/js/article/view/896" rel="noopener" aria-label="Read the EQ-5D-5L article">Read article</a></span></li>
+      <li>Poster: <a href="projects/statin-adherence.html">Direct medical costs and statin adherence in outpatients with dyslipidemia</a>, Thu Duc District General Hospital, 2021–2023. <span class="src">41st Scientific and Technical Conference of Pharmacy (2024)</span></li>
     </ol>
   </section>
 
@@ -355,7 +364,7 @@ footer { color: var(--muted); font-size: 14px; padding: 48px 0 56px; }
     </div>
   </section>
 
-  <footer>Updated November 2026</footer>
+  <footer>Updated December 2026</footer>
 </main>
 
 <script>
