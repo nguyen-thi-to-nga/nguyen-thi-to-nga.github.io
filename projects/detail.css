@@ -95,6 +95,23 @@ h1 { margin: 0; max-width: 24ch; font-size: clamp(2.05rem, 5.2vw, 3.9rem); }
 h2 { margin: 0 0 0.6rem; font-size: 1.4rem; }
 .summary { max-width: 60ch; margin: 0.9rem 0 0; color: #354c55; font-size: 1.05rem; }
 
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--illustration);
+  border-radius: 0.55rem;
+  background: #fff;
+  color: var(--illustration);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.resource-link:hover { text-decoration: underline; }
+.resource-link:focus-visible { outline-color: var(--illustration); }
+
 .project-art {
   width: 100%;
   max-width: 18rem;
